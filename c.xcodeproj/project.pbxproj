@@ -10,9 +10,22 @@
 		B75E8B3D2EC4DA450056DB64 /* c.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = c.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B766E03F2EC8ACE200E9964D /* Exceptions for "c" folder in "c" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = B75E8B3C2EC4DA450056DB64 /* c */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		B75E8B3F2EC4DA450056DB64 /* c */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B766E03F2EC8ACE200E9964D /* Exceptions for "c" folder in "c" target */,
+			);
 			path = c;
 			sourceTree = "<group>";
 		};
@@ -256,6 +269,8 @@
 				DEVELOPMENT_TEAM = HY8TMYT2HW;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = c/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Deco Tree";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +303,8 @@
 				DEVELOPMENT_TEAM = HY8TMYT2HW;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = c/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Deco Tree";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
